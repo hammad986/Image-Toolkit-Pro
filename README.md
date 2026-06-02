@@ -139,6 +139,8 @@ Download the latest Windows executable from GitHub Releases:
 https://github.com/hammad986/Image-Toolkit-Pro/releases/latest/download/ImageToolkitPro.exe
 ```
 
+https://github.com/hammad986/Image-Toolkit-Pro/releases/latest/download/ImageToolkitPro.exe
+
 Before publishing, verify this URL matches the final GitHub repository path.
 
 ## Portfolio Launch Kit
