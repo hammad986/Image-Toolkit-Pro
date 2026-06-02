@@ -100,7 +100,7 @@ Suggested demo flow:
 After recording the demo, add the video link here:
 
 ```text
-Demo Video: https://github.com/MuhammadHammadS/Image-Toolkit-Pro/releases
+Demo Video: https://github.com/hammad986/Image-Toolkit-Pro/releases
 ```
 
 ## Installation
@@ -108,7 +108,7 @@ Demo Video: https://github.com/MuhammadHammadS/Image-Toolkit-Pro/releases
 Clone the repository:
 
 ```bash
-git clone https://github.com/MuhammadHammadS/Image-Toolkit-Pro.git
+git clone https://github.com/hammad986/Image-Toolkit-Pro.git
 cd image-toolkit-pro
 ```
 
@@ -136,7 +136,7 @@ python main.py
 Download the latest Windows executable from GitHub Releases:
 
 ```text
-https://github.com/MuhammadHammadS/Image-Toolkit-Pro/releases/latest/download/ImageToolkitPro.exe
+https://github.com/hammad986/Image-Toolkit-Pro/releases/latest/download/ImageToolkitPro.exe
 ```
 
 Before publishing, verify this URL matches the final GitHub repository path.
