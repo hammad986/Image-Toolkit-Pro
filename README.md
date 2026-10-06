@@ -187,3 +187,5 @@ No additional computer vision features are planned for v1.0.0. Future work shoul
 ## License
 
 This project is released under the [MIT License](LICENSE).
+
+My website [aetherion Labs](https://aetherionlabs.qzz.io) and My [Portfolio](https://hammad986.dpdns.org)
